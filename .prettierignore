@@ -1,0 +1,7 @@
+dist/
+coverage/
+dev-dist/
+test-results/
+playwright-report/
+package-lock.json
+CHANGELOG.md

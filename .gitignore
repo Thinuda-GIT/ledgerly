@@ -1,0 +1,27 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.local
+
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI assistant and editor local files (never commit these)
+.claude/
+CLAUDE.local.md
+.cursor/
+.aider*
+.continue/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+dev-dist/
